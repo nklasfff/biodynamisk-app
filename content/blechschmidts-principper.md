@@ -12,7 +12,7 @@ Erich Blechschmidts arbejde udgør det embryologiske fundament for den biodynami
 
 ## 1. Bevægelse skaber form — ikke omvendt
 
-Blechschmidt viste at funktion altid kommer før struktur i embryologisk udvikling. Bevægelsen er i gang, før formen er færdig: hjertet pulserer, før det er færdigformet, og vævet strækkes, før knoglen dannes. Væskebevægelser og metaboliske felter orkestrerer morfogenesen.
+Blechschmidt viste at funktion altid kommer før struktur i embryologisk udvikling. Hjertet pulserer, før det er færdigformet, og vævet strækkes, før knoglen dannes. Væskebevægelser og metaboliske felter orkestrerer morfogenesen, ikke genetisk programmering alene.
 
 Dette vender en hel videnskabelig grundantagelse på hovedet. Hvor klassisk anatomi læser kroppen som færdige strukturer der efterfølgende sættes i bevægelse, viser Blechschmidts mikroskopiske rekonstruktioner at bevægelsen er det primære — formen er et øjebliksaspekt af den underliggende dynamik.
 
@@ -20,23 +20,23 @@ Vævet er bevægelse, der midlertidigt har antaget en genkendelig kontur. Dette 
 
 ## 2. Væskedynamik som formens primære arkitekt
 
-Otte forskellige metaboliske felter skaber de embryonale strukturer — felter med kompression, ekspansion, koncentration, tilbageholdelse, åbning, trækkraft, erosion og opløsning. De følger tre permeationslove gennem vævet og skaber universelle mønstre.
+Otte forskellige metaboliske felter skaber de embryonale strukturer: kompression, ekspansion, koncentration, tilbageholdelse, åbning, trækkraft, erosion og opløsning. Disse følger tre permeationslove gennem væv og skaber universelle mønstre.
 
-Blechschmidt fandt dem gennem årtiers omhyggeligt arbejde med serielle snit af menneskelige embryoner i Göttingen — et arbejde der stadig udgør den mest detaljerede kortlægning af tidlig human morfogenese, og som blev tilgængeligt på engelsk gennem den bog, han skrev sammen med Raymond Gasser. Hvert felt har sin egen signatur, sin egen retningsbestemte kraft, sit eget tempo.
+Blechschmidt fandt dem gennem årtiers omhyggeligt arbejde med serielle snit af menneskelige embryoner i Göttingen — et arbejde der stadig udgør den mest detaljerede kortlægning af tidlig human morfogenese. Hvert felt har sin egen signatur, sin egen retningsbestemte kraft, sit eget tempo.
 
 Densation skaber den tæthed, hvor brusken begynder. Detraktion trækker i vævet, og dér dannes knoglen. Dilation åbner rum hvor muskel kan udvikle sig. Korrosion opløser væv så hulrum og åbninger kan opstå. Tilsammen udgør de et grammatisk system — et sprog hvori formen tales frem af væsken selv, før nogen genetisk instruktion får mening.
 
 ## 3. Metaboliske felter som organiserende intelligens
 
-De metaboliske felter er dynamiske regioner, hvor specifikke metaboliske og biomekaniske processer skaber form gennem organiserede aktivitetsmønstre. Tidlige felter styrer den grundlæggende organisering, mens de sene felter blandt andet omfatter densationsfelter hvor brusken begynder, detraktionsfelter hvor knoglen dannes, og dilationsfelter hvor muskel udvikles.
+Dynamiske regioner hvor specifikke metaboliske og biomekaniske processer skaber form gennem organiserede aktivitetsmønstre. Tidlige felter styrer grundlæggende organisering, sene felter inkluderer densationsfelter hvor brusken begynder, detraktionsfelter hvor knoglen dannes, dilationsfelter hvor muskel udvikles.
 
 Et metabolsk felt er ikke en afgrænset zone, men et organiseret aktivitetsmønster — en region hvor specifikke biokemiske og biomekaniske processer arbejder i samklang. Felterne har deres egne karakterer og kvaliteter: noget er trækkende, noget er sammenpressende, noget er åbnende, noget er opløsende. De overlapper og udveksler med hinanden i et levende landskab af organiserende intelligens.
 
-For behandleren har dette en direkte konsekvens. Det, embryologien kalder metaboliske felter, er det, vi i behandlingen mærker som væskekroppen — og kroppen kan mærkes som regioner af forskellig metabolsk kvalitet snarere end som anatomiske strukturer. Tætte steder har en anden tonalitet end åbne, og denne forskel er læselig for den trænede sansning.
+For behandleren har dette en direkte konsekvens — kroppen kan mærkes som regioner af forskellig metabolsk kvalitet snarere end som anatomiske strukturer. Tætte steder har en anden tonalitet end åbne, og denne forskel er læselig for den trænede sansning.
 
 ## 4. Ekstragenetisk information er essentiel
 
-Uden ekstragenetisk information — den vejledning der opstår gennem væskedynamik og mekaniske kræfter — ville differentiering ikke begynde. Metaboliske felter skaber organiserede bevægelsesmønstre der opretholder præcis rumlig og tidslig koordination.
+Uden ekstragenetisk information — den vejledning der opstår gennem væskedynamik og mekaniske kræfter — ville differentiering ikke begynde. Metaboliske felter skaber organiserede bevægelsesmønstre der opretholder præcis spatial og temporal koordination.
 
 Generne rummer mulighed, men ikke instruktion. De siger hvad der kan dannes, ikke hvor, hvornår eller i hvilken rækkefølge. Den information leveres af noget andet — af de mekaniske kræfter, væsketrykkene, koncentrationsgradienterne, de relative bevægelser mellem nabolag af celler.
 
@@ -48,7 +48,7 @@ Embryonet deltager aktivt i sin egen udvikling gennem "vækstgestus" — menings
 
 Blechschmidt observerede at embryonale bevægelser ikke er tilfældige eller mekaniske. De har gestus-kvalitet — de udtrykker noget, øver noget, foregriber en funktion der endnu ikke er mulig. Hjertets pulsering begynder før hjertet er færdigformet, som om bevægelsen kalder strukturen ind. Lemmerne strækker sig på måder der mimer fremtidens gang længe før benene kan bære.
 
-Denne selvrefererende kapacitet — at embryonet aflæser sig selv mens det bliver til sig selv — er måske det mest filosofisk udfordrende ved Blechschmidts arbejde. Det peger mod en iboende intelligens der ikke kan reduceres til kemisk kausalitet, og som forbliver virksom gennem hele livet som kroppens kapacitet til at vide hvad den behøver, i mødet med skade, sygdom og forandring.
+Denne selvreferencielle kapacitet — at embryonet aflæser sig selv mens det bliver til sig selv — er måske det mest filosofisk udfordrende ved Blechschmidts arbejde. Det peger mod en iboende intelligens der ikke kan reduceres til kemisk kausalitet, og som forbliver virksom gennem hele livet som kroppens kapacitet til at vide hvad den behøver, i mødet med skade, sygdom og forandring.
 
 ## 6. Cellen som bevægelsesaspekt
 
@@ -56,11 +56,11 @@ Blechschmidt definerede cellen som "et øjeblikkeligt aspekt af rumligt ordnet m
 
 Denne definition er ontologisk — den siger noget om hvad en celle er, ikke kun hvordan den fungerer. Cellen er ikke en lille beholder med indhold, men et midlertidigt kondenseret mønster i en større metabolsk strøm. Skulle bevægelsen ophøre, ville cellen ikke længere eksistere som celle. Dette flytter forståelsen af biologisk liv fra ting til proces, fra struktur til strømning.
 
-For den biodynamiske behandler giver det en præcis forklaring på hvorfor arbejde med bevægelse virker — vi arbejder med selve det niveau hvor cellen lever, ikke med et abstrakt billede lagt ovenpå. Når væskens og metabolismens mønster reorganiserer sig, reorganiserer cellen sig samtidigt, fordi den aldrig var adskilt fra dette mønster.
+For den biodynamiske behandler giver det en præcis forklaring på hvorfor arbejde med bevægelse virker — vi arbejder med selve det niveau hvor cellen lever, ikke et abstrakt overlay. Når væskens og metabolismens mønster reorganiserer sig, reorganiserer cellen sig samtidigt, fordi den aldrig var adskilt fra dette mønster.
 
 ## 7. Fra periferi til centrum udvikling
 
-Udvikling sker fra ydre til indre — organer formes udefra og ind gennem væskedynamik snarere end gennem genetisk samling. Også dette går imod den traditionelle forståelse af morfogenesen.
+Udvikling sker fra ydre til indre — organer formes udefra og ind gennem væskedynamik snarere end gennem genetisk samling. Dette vender traditionel forståelse af morfogenese på hovedet.
 
 I Blechschmidts observationer dannes de fleste organer ikke ved at indre celler vokser udad og fylder en plads, men ved at omgivelserne — det ydre felt af tryk, træk og væskestrømme — former en hulhed eller en tæthed der senere bliver til organet. Organet er først og fremmest et resultat af det rum der favner det.
 
