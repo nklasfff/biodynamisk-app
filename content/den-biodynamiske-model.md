@@ -20,7 +20,7 @@ Disse kræfter udtrykker en iboende visdom — en selv-organiserende, dynamisk i
 
 Kræfterne udtrykker sig gennem specifikke bevægelser og rytmer i kroppen — fra embryonale bølger af vækst over metabolske cyklusser til de unikke bevægelser, der opstår gennem Primary Respiration.
 
-I den biodynamiske behandling lærer vi at genkende disse kræfters forskellige udtryk. Vi mærker hvordan de pulserer gennem vævet, hvordan de organiserer væskerne, hvordan de orkestrerer helingsprocesserne. Og vigtigst af alt — vi lærer at vores rolle ikke er at dirigere disse kræfter, men at skabe de optimale betingelser for deres naturlige udfoldelse.
+I den biodynamiske behandling lærer vi at genkende disse kræfters forskellige udtryk. Vi mærker, hvordan de pulserer gennem vævet, hvordan de organiserer væskerne og hvordan de orkestrerer helingsprocesserne. Og vigtigst af alt — vi lærer at vores rolle ikke er at dirigere disse kræfter, men at skabe de optimale betingelser for deres naturlige udfoldelse.
 
 Når behandleren synkront møder og smelter sammen med disse bevægelser, opstår en kraftfuld samklang, hvorigennem kræfternes helende potentiale naturligt vækkes.
 
@@ -30,19 +30,19 @@ Bag alle disse bevægelser ligger en stilhed. Den er ikke fravær af bevægelse,
 
 I den biodynamiske forståelse er kroppen skabt som en helhed fra begyndelsen — organismen eksisterer først og sidst som et integreret kontinuum, hvorfra dele gradvist træder frem gennem differentiering. Denne primære enhed er ikke summen af komponenter, men udgør en fundamental, levende helhed, som organiserer og opretholder delene, og ikke mindst deres relation til helheden.
 
-Fra det øjeblik sædcelle og ægcelle mødes, eksisterer vi som en helhed. Den første celle indeholder allerede hele potentialet — ikke som en samling af dele der skal sættes sammen, men som en ubrudt helhed hvorfra specifikke strukturer gradvist træder frem. Denne oprindelige helhed forbliver gennem hele livet som det organiserende princip.
+Fra det øjeblik sædcelle og ægcelle mødes, eksisterer vi som en helhed. Den første celle indeholder allerede hele potentialet — ikke som en samling af dele, der skal sættes sammen, men som en ubrudt helhed, hvorfra specifikke strukturer gradvist træder frem. Denne oprindelige helhed forbliver gennem hele livet som det organiserende princip.
 
-Der er ingen egentlig adskillelse mellem kroppens tilsyneladende forskellige systemer — det fysiske, følelsesmæssige, psykiske og spirituelle er forskellige udtryk for samme proces, samme energi. Hver lokal forandring påvirker hele systemet gennem feltets ubrudte og altid udvekslende sammenhæng — der er ingen isolerede dele eller hændelser.
+Der er ingen egentlig adskillelse mellem kroppens tilsyneladende forskellige systemer — det fysiske, følelsesmæssige, psykiske og spirituelle er forskellige udtryk for samme proces, samme energi. Hver lokal forandring påvirker hele systemet gennem feltets ubrudte og altid udvekslende sammenhæng — der ér ingen isolerede dele eller hændelser.
 
 Kroppen arbejder altid systemisk ud fra én eneste prioritering: at sikre helhedens integritet bedst muligt under de givne omstændigheder. Denne prioritering er ikke styret af bevidst vilje, men af en dybere og iboende intelligens, som kender hele personens fulde udvikling, historie, ressourcer og behov.
 
-I behandlingssituationen betyder dette, at vi aldrig kun arbejder med et knæ, en skulder eller en hovedpine. Vi arbejder altid med hele mennesket — med den levende helhed hvor knæet, skulderen eller hovedet eksisterer som integrerede aspekter. Symptomet er helhedens måde at kommunikere på, og heling sker, når helheden finder sin nye balance.
+I behandlingssituationen betyder dette, at vi aldrig kun arbejder med et knæ, en skulder eller en hovedpine. Vi arbejder altid med hele mennesket — med den levende helhed, hvor knæet, skulderen eller hovedet eksisterer som integrerede aspekter. Symptomet er helhedens måde at kommunikere på, og heling sker, når helheden finder sin nye balance.
 
 ## Den Kontinuerlige Tilblivelse
 
 Livet er aldrig statisk, men udgør en uafbrudt bliven-til proces, hvor hver tilstand forbereder og derfor er et aspekt af den næste. Form opstår gennem bevægelsens egen dynamik, identitet gennem processens kontinuitet og normal funktion gennem dynamisk balance og udveksling.
 
-Vi er aldrig færdige med at blive til. Fra øjeblik til øjeblik genskabes vi — hver celle fornyes, hver tanke bevæger sig, hver følelse transformeres. Det vi kalder "mig" er ikke en fast entitet men en kontinuerlig proces af tilblivelse. I denne forståelse ligger nøglen til heling — intet er permanent fastlåst, alt er i bevægelse mod sin næste form.
+Vi er aldrig færdige med at blive til. Fra øjeblik til øjeblik genskabes vi — hver celle fornyes, hver tanke bevæger sig og hver følelse transformeres. Det, som vi kalder “mig”, er ikke en fast entitet, men en kontinuerlig proces af tilblivelse. I denne forståelse ligger nøglen til heling — intet er permanent fastlåst; alt er i bevægelse mod sin næste form.
 
 Denne vedvarende forandring følger naturlige, organiserende principper, som sikrer helhedens sammenhæng og integritet gennem såvel vedligeholdende som transformative trin.
 
@@ -54,17 +54,17 @@ Under trygge og mødende omstændigheder har kroppen en iboende kapacitet til at
 
 Når klientens krop befinder sig i denne kohærente tilstand, er det terapeutiske potentiale på sit højeste. Det er en tilstand, som minder om stamcellen i det oprindelige protoplasma i fosterstadiet — kroppen er ikke længere underlagt nervesystemets kontrol, men er i stedet fri til at bevæges i alle retninger og er således i stand til atter at synkroniseres med helhedens behov.
 
-Denne tilstand — som vi kalder The Neutral — er ikke blot dyb afslapning. Det er en grundlæggende omstilling af hele systemet, hvor de normale grænser mellem væv, væske og energi opløses. Kroppen bliver igen til det den var i begyndelsen — ren potentialitet, åben for forandring i enhver retning. The Neutral er ikke selve helingen, men døren til den. Når hele mennesket er kommet dertil, kan de helende kræfter tage over – og det er dér, kroppen husker sin oprindelige kapacitet for fuldstændig fornyelse.
+Denne tilstand — som vi kalder The Neutral — er ikke blot dyb afslapning. Det er en grundlæggende omstilling af hele systemet, hvor de normale grænser mellem væv, væske og energi opløses. Kroppen bliver igen til det, den var i begyndelsen — rent potentiale, åben for forandring i enhver retning. The Neutral er ikke selve helingen, men døren til den. Når hele mennesket er kommet dertil, kan de helende kræfter tage over – og det er dér, kroppen husker sin oprindelige kapacitet for fuldstændig fornyelse.
 
 ## Felters Dynamik og Grænser
 
 Den biodynamiske model ser kroppen som organiseret gennem dynamiske, forbundne felter, hvor grænser fungerer som aktive udviklings- og udvekslingszoner. Metabolske, kemiske og energetiske processer skaber dynamiske landskaber, som former vækst, udvikling og heling gennem deres unikke position og indbyrdes relation.
 
-Ved grænsefladerne mellem disse tilsyneladende forskellige, men forbundne områder sker der en intensivering af de biodynamiske kræfter — her bliver harmoniske, resonerende interfaces til indgange for nye strukturer og funktioners skabelse.
+Ved grænsefladerne mellem disse tilsyneladende forskellige, men forbundne områder sker der en intensivering af de biodynamiske kræfter — her bliver harmoniske, resonerende interfaces til indgange for nye strukturers og funktioners skabelse.
 
 Potentialet for disse radikale processer lever altid i os — det kan ikke ødelægges, men vi kan miste den direkte og frie kontakt til det. Den biodynamiske model handler om at genskabe denne kontakt og skabe betingelser, hvor kroppens egen oprindelige visdom kan udfolde sin enestående helende og normaliserende kraft.
 
-Hver behandling er således en invitation — ikke til at reparere eller korrigere, men til at genopvække kontakten til de kræfter som altid allerede arbejder mod helhed. Vores hænder bliver broer, vores stilhed bliver rum, vores synkrone tilstedeværelse bliver den resonans hvorigennem kroppen husker sin egen vej hjem.
+Hver behandling er således en invitation — ikke til at reparere eller korrigere, men til at genetablere kontakten til de kræfter, som altid allerede arbejder mod helhed. Vores hænder bliver broer og vores stilhed bliver rummet, hvor vores synkrone tilstedeværelse skaber den resonans, hvorigennem kroppen husker sin egen vej hjem.
 
 ## Relationer
 
